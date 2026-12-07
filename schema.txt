@@ -1,0 +1,14 @@
+permission_id | bigint
+permission_name | varchar(50)
+component | varchar(255)
+create_by | varchar(64)
+create_time | datetime
+update_by | varchar(64)
+update_time | datetime
+remark | varchar(500)
+permission_id=100 | permission_name=用户管理 | component=/user/list | create_by=admin | create_time=2025-07-24 16:57:55 | update_by= | update_time=null | remark=用户管理菜单 | 
+permission_id=101 | permission_name=角色管理 | component=/role/list | create_by=admin | create_time=2025-07-24 16:57:55 | update_by= | update_time=null | remark=角色管理菜单 | 
+permission_id=102 | permission_name=菜单管理 | component=system/menu/index | create_by=admin | create_time=2025-07-24 16:57:55 | update_by= | update_time=null | remark=菜单管理菜单 | 
+permission_id=104 | permission_name=操作日志 | component=monitor/operlog/index | create_by=admin | create_time=2025-07-24 16:57:55 | update_by= | update_time=null | remark=操作日志菜单 | 
+permission_id=105 | permission_name=登录日志 | component=/logininfor/index | create_by=admin | create_time=2025-07-24 16:57:55 | update_by= | update_time=2025-10-21 16:33:23 | remark=登录日志菜单 | 
+permission_id=109 | permission_name=新增仓库 | component=/warehouse/addWarehouse | create_by= | create_time=2025-11-21 15:09:05 | update_by= | update_time=null | remark= | 
